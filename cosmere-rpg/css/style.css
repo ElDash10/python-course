@@ -350,9 +350,21 @@ body {
   background-size: cover;
   background-position: center 30%;
 }
-.mode-art--vs-ai { background: radial-gradient(circle at 60% 35%, #2f5fae, #0f1530), radial-gradient(circle at 30% 70%, #8b5cf655, transparent 55%); }
-.mode-art--custom { background: radial-gradient(circle at 40% 40%, #7a5a2e, #171226), radial-gradient(circle at 70% 30%, #f0c46a33, transparent 55%); }
-.mode-art--tutorial { background: radial-gradient(circle at 50% 40%, #315a63, #101a2c), radial-gradient(circle at 65% 70%, #6fe4ff33, transparent 55%); }
+.mode-art--vs-ai {
+  background-image: linear-gradient(180deg, rgba(10,12,24,0) 40%, rgba(10,12,24,0.65) 100%), url("../assets/mode-vs-ai.webp");
+  background-size: cover;
+  background-position: center 18%;
+}
+.mode-art--custom {
+  background-image: linear-gradient(180deg, rgba(10,12,24,0) 40%, rgba(10,12,24,0.65) 100%), url("../assets/mode-custom.webp");
+  background-size: cover;
+  background-position: center 42%;
+}
+.mode-art--tutorial {
+  background-image: linear-gradient(180deg, rgba(10,12,24,0) 40%, rgba(10,12,24,0.65) 100%), url("../assets/mode-tutorial.webp");
+  background-size: cover;
+  background-position: center 22%;
+}
 
 .mode-icon-circle {
   position: absolute; left: 18px; top: 92px;
@@ -388,8 +400,8 @@ body {
 .deck-card:hover { transform: translateY(-3px); border-color: rgba(139,92,246,0.45); }
 
 .deck-art { height: 128px; }
-.deck-card[data-shard="honor"] .deck-art { background: radial-gradient(circle at 40% 25%, #3a5fbf, #10162c 75%); }
-.deck-card[data-shard="ruin"] .deck-art { background: radial-gradient(circle at 45% 25%, #8a2e3a, #1c0f18 75%); }
+.deck-card[data-shard="honor"] .deck-art { background: url("../assets/deck-honor.webp") center 12% / cover; }
+.deck-card[data-shard="ruin"] .deck-art { background: url("../assets/deck-ruin.webp") center 10% / cover; }
 .deck-card[data-shard="preservation"] .deck-art { background: radial-gradient(circle at 45% 25%, #3f7d4e, #0f1c15 75%); }
 .deck-card[data-shard="odium"] .deck-art { background: radial-gradient(circle at 45% 25%, #4a1f38, #150a14 75%); }
 .deck-card[data-shard="cultivation"] .deck-art { background: radial-gradient(circle at 45% 25%, #2f8a5c, #0d1c16 75%); }
@@ -480,9 +492,9 @@ body {
   width: 34px; height: 34px; border-radius: 8px; flex-shrink: 0;
   box-shadow: inset 0 0 0 1px rgba(255,255,255,0.12);
 }
-.recent-thumb--honor { background: radial-gradient(circle at 35% 30%, #4a6fd6, #111530); }
-.recent-thumb--ruin { background: radial-gradient(circle at 35% 30%, #9a3a4a, #1c0f18); }
-.recent-thumb--honor2 { background: radial-gradient(circle at 35% 30%, #3b5fae, #10162c); }
+.recent-thumb--honor { background: url("../assets/deck-honor.webp") center 8% / cover; }
+.recent-thumb--ruin { background: url("../assets/deck-ruin.webp") center 8% / cover; }
+.recent-thumb--honor2 { background: url("../assets/mode-vs-player.webp") 30% 25% / 200% auto; }
 .recent-thumb--endowment { background: radial-gradient(circle at 35% 30%, #cf9d40, #241a0c); }
 .recent-info { flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 4px; }
 .recent-name { font-size: 12px; color: var(--text-bright); font-weight: 600; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
